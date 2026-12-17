@@ -1,4 +1,4 @@
-// Edo Word of the Day — loader. Install this once in Scriptable; you never need to reinstall it.
+// Edo Word of the Day — loader v2. Install this once in Scriptable; you never need to reinstall it.
 // Once a day it downloads the latest widget code and word list from GitHub,
 // keeps the last copy that worked, and draws the widget with it.
 //
@@ -27,7 +27,7 @@ function readJSON(name, fallback) {
 
 // Download a file at most once a day; keep the old copy if the new one fails its check.
 async function refresh(remote, local, check) {
-  const stamp = readJSON("checked.json", {});
+  const stamp = readJSON("checked.json", {}) || {};
   if (stamp[local] === todayKey && fm.fileExists(file(local))) return;
   try {
     const req = new Request(SOURCE + remote + "?day=" + encodeURIComponent(todayKey));
@@ -56,7 +56,7 @@ await refresh("widget.js", "widget.js", async body => {
 });
 
 // Skipping ahead: a tap on the widget runs this script with ?next=1
-const skip = readJSON("skip.json", { day: todayKey, offset: 0 });
+const skip = readJSON("skip.json", null) || { day: todayKey, offset: 0 };
 if (skip.day !== todayKey) { skip.day = todayKey; skip.offset = 0; }
 const query = (args && args.queryParameters) || {};
 if (query.next) skip.offset += 1;
