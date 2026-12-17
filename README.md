@@ -1,30 +1,83 @@
 # Edo Word of the Day
 
-A daily Edo (Ẹ̀dó) word on your iPhone Home Screen, with a picture from the history of the Benin Kingdom. Built as a [Scriptable](https://scriptable.app) widget, so it runs on iOS 14 and later.
+Learn one Edo (Ẹ̀dó) word every day, right on your iPhone Home Screen, with a picture from the history of the Benin Kingdom.
 
-## Install (once)
+**Works on any iPhone with iOS 14 or later. Free. Takes about 3 minutes.**
 
-1. Install **Scriptable** (free) from the App Store.
-2. Open `loader/Edo Word of the Day.js`, copy all of it, and paste it into a new script in Scriptable named **Edo Word of the Day**.
-3. Add a Scriptable widget to your Home Screen (small, medium or large), tap **Edit Widget**, and choose **Edo Word of the Day** as the script.
+---
 
-You never need to reinstall: the loader downloads the latest word list and widget code from this repository once a day.
+## Set it up (one time)
 
-## Use it
+### 1. Get the free Scriptable app
+Download **Scriptable** from the App Store: https://apps.apple.com/app/scriptable/id1405459188
 
-- **New word every day** at midnight. Everyone sees the same word on the same day.
-- **Tap the widget** to see the next word. It goes back to today's word at midnight.
-- **Change the color:** Edit Widget > Parameter, then type `red`, `dark`, `bronze`, `blue`, `green`, or a hex color such as `#123A5C`.
+### 2. Copy the widget code
+Open this link on your iPhone in **Safari**:
 
-## How it works
+👉 **https://raw.githubusercontent.com/Aghatise-owen/edo-word-of-the-day/main/loader/Edo%20Word%20of%20the%20Day.js**
+
+You'll see a page of code. Touch and hold the text, tap **Select All**, then tap **Copy**.
+
+### 3. Paste it into Scriptable
+1. Open **Scriptable** and tap **+** (top right).
+2. Tap the empty page and **Paste**.
+3. Tap the title at the top and rename the script to exactly: **Edo Word of the Day**
+4. Tap **▶︎** (bottom right). After a moment you'll see today's Edo word. That means it works!
+5. Tap **Done**.
+
+### 4. Add it to your Home Screen
+1. Go to your Home Screen. **Touch and hold** an empty spot until the apps wiggle.
+2. Tap **+** (top left), search **Scriptable**, swipe to the **medium** size, and tap **Add Widget**.
+3. The new widget is blank. **Touch and hold it** (don't tap) and choose **Edit Widget**.
+4. **Script** → choose **Edo Word of the Day**.
+5. **When Interacting** → choose **Run Script**.
+6. Tap outside the box. Done!
+
+You only do this once. New words, pictures and design updates arrive by themselves.
+
+---
+
+## Using it
+
+- **A new word every day** at midnight.
+- **Tap the widget** to peek at the next word. It goes back to today's word at midnight.
+- **Sizes:** small, medium (recommended) and large all work. Add more than one if you like.
+
+## Change the color
+
+The default is **coral-bead red**, the red of the Benin royal court. To pick another:
+
+1. Touch and hold the widget and choose **Edit Widget**.
+2. Tap **Parameter** and type one of these:
+
+| Type this | Color |
+| --- | --- |
+| *(leave empty)* or `red` | coral-bead red (default) |
+| `bronze` | Benin bronze |
+| `dark` | near black |
+| `blue` | deep blue |
+| `green` | deep green |
+| `#123A5C` | any color code you like |
+
+3. Tap outside the box. The widget redraws with the new color.
+
+## Something not working?
+
+- **"Connect to the internet once to load your Edo word."** Turn on Wi-Fi or data and tap **▶︎** in Scriptable once.
+- **The widget says "Select script".** Touch and hold it, choose **Edit Widget**, and pick **Edo Word of the Day** as the Script.
+- **Tapping doesn't show the next word.** In Edit Widget, set **When Interacting** to **Run Script**, and check the script is named exactly **Edo Word of the Day**.
+
+---
+
+## How it works (for the curious)
 
 | File | What it is |
 | --- | --- |
-| `loader/Edo Word of the Day.js` | The small script people install. Downloads the two files below at most once a day, tests new code before using it, and keeps the last working copy for when there is no internet. |
-| `widget.js` | The widget's design. Change it here and every phone picks it up within a day. |
-| `data/words.json` | The words and pictures. Today's word is `words[(days since start) mod count]`. |
+| `loader/Edo Word of the Day.js` | The small script people install. Once a day it downloads the two files below, tests new code before using it, and keeps the last working copy for when there is no internet. |
+| `widget.js` | The widget's design. A change here reaches every phone within a day. |
+| `data/words.json` | The words and pictures. Today's word is `words[(days since start) mod count]`, so everyone sees the same word on the same day. |
 
-To add words, append them to `words` in `data/words.json` (`[word, tones, meaning, category]`). Appending keeps everyone's past days the same; inserting in the middle shifts later days.
+To add words, append them to `words` in `data/words.json` (`[word, tones, meaning, category]`). Appending keeps past days the same; inserting in the middle shifts later days.
 
 ## Sources
 
@@ -32,4 +85,4 @@ To add words, append them to `words` in `data/words.json` (`[word, tones, meanin
 - "Ù rú èsé" (thank you): Alex G. Igbineweka, *Teach Yourself Edo Language*.
 - Pictures: public domain and CC0 images on Wikimedia Commons (Metropolitan Museum of Art open access photos, and Olfert Dapper's 1668 engraving of Benin City).
 
-Corrections from Edo speakers are welcome: open an issue or a pull request.
+Edo speakers: corrections are welcome. Open an issue or a pull request.

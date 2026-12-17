@@ -94,29 +94,32 @@ module.exports = async function build(data, opts) {
   const img = opts.picture;
 
   if (opts.family === "medium") {
+    // Word on the left edge, picture on the right edge, filling the whole widget.
+    wd.setPadding(14, 16, 14, 14);
     const row = wd.addStack();
     row.layoutHorizontally();
+    row.topAlignContent();
     const left = row.addStack();
     left.layoutVertically();
     text(left, "Edo · " + cat + skipped, 13, { color: SOFT });
-    left.addSpacer(4);
-    text(left, w[0], 28, { bold: true, min: 0.6 });
+    left.addSpacer(6);
+    text(left, w[0], 30, { bold: true, min: 0.55 });
+    left.addSpacer(2);
     if (w[1]) text(left, w[1], 15, { color: SOFT, min: 0.7 });
-    left.addSpacer(4);
-    text(left, short, 15, { lines: 2, min: 0.8 });
+    left.addSpacer(6);
+    text(left, short, 16, { lines: 2, min: 0.8 });
     left.addSpacer();
+    row.addSpacer(); // pushes the word to the left edge and the picture to the right edge
     if (img) {
-      row.addSpacer(12);
       const right = row.addStack();
       right.layoutVertically();
-      text(right, pic[1], 12, { color: SOFT, min: 0.7 });
-      right.addSpacer(4);
       const im = right.addImage(img);
-      im.imageSize = new Size(124, 96);
-      im.cornerRadius = 12;
+      im.imageSize = new Size(146, 106);
+      im.cornerRadius = 14;
       im.applyFillingContentMode();
+      right.addSpacer(4);
+      text(right, pic[1], 11, { color: SOFT, min: 0.7 });
     }
-    row.addSpacer(); // keep the content against the left edge instead of centered
     return wd;
   }
 
