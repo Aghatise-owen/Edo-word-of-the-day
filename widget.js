@@ -32,9 +32,30 @@ function pick(list, n) {
   return list[((n % list.length) + list.length) % list.length];
 }
 
-// The word for a date: one per day, the same for everyone.
+function dayOf(text) {
+  const [y, m, d] = text.split("-").map(Number);
+  return Date.UTC(y, m - 1, d) / DAY;
+}
+
+// Days since data.start: drives the picture, and the word when there are no weekly themes.
 function todayIndex(data, now) {
   return dayNumber(now) - startDay(data);
+}
+
+// Today's word and its label: one per day, the same for everyone.
+// With weekly themes (data.weeks), weeks run Sunday to Saturday from data.weekStart and
+// each week lists 7 word indexes, Sunday first. After the last week it starts again.
+function today(data, now) {
+  if (Array.isArray(data.weeks) && data.weeks.length && data.weekStart) {
+    const d = dayNumber(now) - dayOf(data.weekStart);
+    if (d >= 0) {
+      const week = pick(data.weeks, Math.floor(d / 7));
+      const i = week && week.days && week.days[d % 7];
+      if (data.words[i]) return { w: data.words[i], label: week.theme };
+    }
+  }
+  const w = pick(data.words, todayIndex(data, now));
+  return { w, label: (data.categories || {})[w[3]] || "" };
 }
 
 function themeOf(name) {
@@ -49,10 +70,8 @@ function themeOf(name) {
 
 module.exports = async function build(data, opts) {
   const now = opts.now || new Date();
-  const n = todayIndex(data, now);
-  const w = pick(data.words, n);
-  const pic = pick(data.pictures, n);
-  const cat = data.categories[w[3]] || "";
+  const { w, label: cat } = today(data, now);
+  const pic = pick(data.pictures, todayIndex(data, now));
   const short = w[2].split(";")[0];
   const th = themeOf(opts.theme);
 
@@ -88,7 +107,7 @@ module.exports = async function build(data, opts) {
     wd.addSpacer(6);
     text(wd, short, 15, { lines: 2, min: 0.8 });
     wd.addSpacer();
-    text(wd, cat, 12, { color: SOFT });
+    text(wd, cat, 12, { color: SOFT, min: 0.7 });
     return wd;
   }
 
@@ -102,7 +121,7 @@ module.exports = async function build(data, opts) {
     row.topAlignContent();
     const left = row.addStack();
     left.layoutVertically();
-    text(left, "Edo · " + cat, 13, { color: SOFT });
+    text(left, "Edo · " + cat, 13, { color: SOFT, min: 0.7 });
     left.addSpacer(6);
     text(left, w[0], 30, { bold: true, min: 0.55 });
     left.addSpacer(2);
@@ -125,7 +144,7 @@ module.exports = async function build(data, opts) {
   }
 
   // large and extra large
-  text(wd, "Edo word of the day · " + cat, 13, { color: SOFT });
+  text(wd, "Edo word of the day · " + cat, 13, { color: SOFT, min: 0.7 });
   wd.addSpacer(8);
   text(wd, w[0], 34, { bold: true, min: 0.6 });
   if (w[1]) text(wd, "Say it: " + w[1], 17, { color: SOFT });

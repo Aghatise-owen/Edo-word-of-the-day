@@ -1,7 +1,7 @@
 {
  "version": 1,
  "start": "2026-12-16",
- "note": "Edit this file to change the words for everyone. Keep the order: index = days since start, mod the number of words.",
+ "note": "Edit this file to change the words for everyone. Keep the order: index = days since start, mod the number of words. Weekly themes: weeks run Sunday to Saturday from weekStart; weeks[k].days are 7 indexes into words, Sunday first. After the last week the themes start again from the first. Old loaders still read words/start/pictures.",
  "categories": {
   "G": "Greetings",
   "F": "Family",
@@ -97,5 +97,16 @@
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Head_of_an_Oba_MET_DP231468.jpg/500px-Head_of_an_Oba_MET_DP231468.jpg", "Head of an Oba"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Plaque-_Palace_Priest_%28Ooton%29_MET_DT6561.jpg/500px-Plaque-_Palace_Priest_%28Ooton%29_MET_DT6561.jpg", "Palace priest plaque"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Plaque_Fragment-_Mudfish_MET_DT6562.jpg/500px-Plaque_Fragment-_Mudfish_MET_DT6562.jpg", "Mudfish plaque"]
+ ],
+ "language": "Edo",
+ "weekStart": "2026-12-13",
+ "weeks": [
+  {"theme": "Greetings", "days": [4, 6, 7, 0, 1, 2, 3]},
+  {"theme": "Family", "days": [8, 14, 20, 36, 46, 51, 61]},
+  {"theme": "Numbers", "days": [9, 15, 21, 27, 32, 37, 42]},
+  {"theme": "Time of day", "days": [10, 16, 22, 28, 33, 38, 43]},
+  {"theme": "Food", "days": [11, 17, 23, 29, 34, 39, 49]},
+  {"theme": "Feelings", "days": [12, 18, 24, 30, 35, 40, 45]},
+  {"theme": "Days, months and years", "days": [48, 53, 58, 63, 67, 69, 71]}
  ]
 }
