@@ -116,6 +116,7 @@ module.exports = async function build(data, opts) {
       im.cornerRadius = 12;
       im.applyFillingContentMode();
     }
+    row.addSpacer(); // keep the content against the left edge instead of centered
     return wd;
   }
 
