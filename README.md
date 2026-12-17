@@ -30,8 +30,7 @@ You'll see a page of code. Touch and hold the text, tap **Select All**, then tap
 2. Tap **+** (top left), search **Scriptable**, swipe to the **medium** size, and tap **Add Widget**.
 3. The new widget is blank. **Touch and hold it** (don't tap) and choose **Edit Widget**.
 4. **Script** → choose **Edo Word of the Day**.
-5. **When Interacting** → choose **Run Script**.
-6. Tap outside the box. Done!
+5. Tap outside the box. Done!
 
 You only do this once. New words, pictures and design updates arrive by themselves.
 
@@ -39,8 +38,8 @@ You only do this once. New words, pictures and design updates arrive by themselv
 
 ## Using it
 
-- **A new word every day** at midnight.
-- **Tap the widget** to peek at the next word. It goes back to today's word at midnight.
+- **One new word every day** at midnight. Everyone gets the same word on the same day.
+- iPhone decides exactly when widgets redraw, so the new word can take a little while after midnight to appear. To see it right away, open Scriptable and tap **▶︎** on **Edo Word of the Day**.
 - **Sizes:** small, medium (recommended) and large all work. Add more than one if you like.
 
 ## Change the color
@@ -65,7 +64,7 @@ The default is **coral-bead red**, the red of the Benin royal court. To pick ano
 
 - **"Connect to the internet once to load your Edo word."** Turn on Wi-Fi or data and tap **▶︎** in Scriptable once.
 - **The widget says "Select script".** Touch and hold it, choose **Edit Widget**, and pick **Edo Word of the Day** as the Script.
-- **Tapping doesn't show the next word.** In Edit Widget, set **When Interacting** to **Run Script**, and check the script is named exactly **Edo Word of the Day**.
+- **Still showing yesterday's word.** Open Scriptable and tap **▶︎** on **Edo Word of the Day**. If the Home Screen still hasn't changed, touch and hold the widget, choose **Edit Widget**, and pick the script again.
 
 ---
 

@@ -4,7 +4,10 @@
 //
 // module.exports(data, opts) returns a ListWidget.
 //   data: the parsed data/words.json
-//   opts: { family: "small" | "medium" | "large" | "extraLarge", theme: string, offset: number, picture: Image | null, now: Date }
+//   opts: { family: "small" | "medium" | "large" | "extraLarge", theme: string, picture: Image | null, now: Date }
+//
+// Everyone sees the same single word each day. There is no skipping ahead: opts.offset,
+// which older loaders (v3 and earlier) still pass after a tap on the widget, is ignored.
 
 const THEMES = {
   red:   { bg: ["#8E1426", "#4A0A14"], ink: "#FBF1E6" },
@@ -29,9 +32,9 @@ function pick(list, n) {
   return list[((n % list.length) + list.length) % list.length];
 }
 
-// The word for a date, plus any skips the person made today.
-function todayIndex(data, now, offset) {
-  return dayNumber(now) - startDay(data) + (offset || 0);
+// The word for a date: one per day, the same for everyone.
+function todayIndex(data, now) {
+  return dayNumber(now) - startDay(data);
 }
 
 function themeOf(name) {
@@ -46,7 +49,7 @@ function themeOf(name) {
 
 module.exports = async function build(data, opts) {
   const now = opts.now || new Date();
-  const n = todayIndex(data, now, opts.offset);
+  const n = todayIndex(data, now);
   const w = pick(data.words, n);
   const pic = pick(data.pictures, n);
   const cat = data.categories[w[3]] || "";
@@ -71,11 +74,9 @@ module.exports = async function build(data, opts) {
   wd.setPadding(16, 16, 16, 16);
   wd.refreshAfterDate = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 1);
 
-  const skipped = opts.offset ? " · +" + opts.offset : "";
-
   if (opts.family === "small") {
     const top = wd.addStack();
-    text(top, "Edo word" + skipped, 13, { color: SOFT });
+    text(top, "Edo word", 13, { color: SOFT });
     top.addSpacer();
     const dot = top.addText("●");
     dot.font = Font.systemFont(9);
@@ -101,7 +102,7 @@ module.exports = async function build(data, opts) {
     row.topAlignContent();
     const left = row.addStack();
     left.layoutVertically();
-    text(left, "Edo · " + cat + skipped, 13, { color: SOFT });
+    text(left, "Edo · " + cat, 13, { color: SOFT });
     left.addSpacer(6);
     text(left, w[0], 30, { bold: true, min: 0.55 });
     left.addSpacer(2);
@@ -124,7 +125,7 @@ module.exports = async function build(data, opts) {
   }
 
   // large and extra large
-  text(wd, "Edo word of the day · " + cat + skipped, 13, { color: SOFT });
+  text(wd, "Edo word of the day · " + cat, 13, { color: SOFT });
   wd.addSpacer(8);
   text(wd, w[0], 34, { bold: true, min: 0.6 });
   if (w[1]) text(wd, "Say it: " + w[1], 17, { color: SOFT });
@@ -144,6 +145,6 @@ module.exports = async function build(data, opts) {
   return wd;
 };
 
-module.exports.pictureFor = function (data, now, offset) {
-  return pick(data.pictures, todayIndex(data, now || new Date(), offset));
+module.exports.pictureFor = function (data, now) {
+  return pick(data.pictures, todayIndex(data, now || new Date()));
 };

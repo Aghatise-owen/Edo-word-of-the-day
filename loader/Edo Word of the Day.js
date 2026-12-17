@@ -1,10 +1,10 @@
-// Edo Word of the Day — loader v3. Install this once in Scriptable; you never need to reinstall it.
+// Edo Word of the Day — loader v4. Install this once in Scriptable; you never need to reinstall it.
 // Once a day it downloads the latest widget code and word list from GitHub,
 // keeps the last copy that worked, and draws the widget with it.
 //
 // Widget settings (touch and hold the widget > Edit Widget > Parameter):
 //   red (default), dark, bronze, blue, green, or a color like #123A5C
-// Tap the widget to see the next word; it goes back to today's word at midnight.
+// One new word every day at midnight, the same word for everyone.
 // Tap ▶︎ in Scriptable to download the latest version from GitHub right away.
 
 const SOURCE = "https://raw.githubusercontent.com/Aghatise-owen/edo-word-of-the-day/main/";
@@ -14,8 +14,8 @@ const dir = fm.joinPath(fm.documentsDirectory(), "edo-word-of-the-day");
 if (!fm.fileExists(dir)) fm.createDirectory(dir, true);
 const file = name => fm.joinPath(dir, name);
 const todayKey = new Date().toDateString();
-// Run by hand in the app (not by the widget or a tap on it): always fetch the newest files.
-const FORCE = !config.runsInWidget && !((args && args.queryParameters) || {}).next;
+// Run by hand in the app (not by the widget): always fetch the newest files.
+const FORCE = !config.runsInWidget;
 
 function readJSON(name, fallback) {
   const p = file(name);
@@ -58,14 +58,6 @@ await refresh("widget.js", "widget.js", async body => {
   return typeof m === "function";
 });
 
-// Skipping ahead: a tap on the widget runs this script with ?next=1
-const skip = readJSON("skip.json", null) || { day: todayKey, offset: 0 };
-if (skip.day !== todayKey) { skip.day = todayKey; skip.offset = 0; }
-const query = (args && args.queryParameters) || {};
-if (query.next) skip.offset += 1;
-if (query.today) skip.offset = 0;
-fm.writeString(file("skip.json"), JSON.stringify(skip));
-
 const data = readJSON("words.json", null);
 let widget;
 if (!data || !fm.fileExists(file("widget.js"))) {
@@ -79,7 +71,7 @@ if (!data || !fm.fileExists(file("widget.js"))) {
   const family = config.widgetFamily || "medium";
   let picture = null;
   if (family !== "small" && build.pictureFor) {
-    const pic = build.pictureFor(data, new Date(), skip.offset);
+    const pic = build.pictureFor(data, new Date());
     const name = "pic-" + encodeURIComponent(pic[0]).slice(-60).replace(/[^A-Za-z0-9]/g, "") + ".jpg";
     if (fm.fileExists(file(name))) picture = fm.readImage(file(name));
     else {
@@ -91,8 +83,7 @@ if (!data || !fm.fileExists(file("widget.js"))) {
       } catch (e) { picture = null; }
     }
   }
-  widget = await build(data, { family, theme: args && args.widgetParameter, offset: skip.offset, picture, now: new Date() });
-  widget.url = "scriptable:///run?scriptName=" + encodeURIComponent(Script.name()) + "&next=1";
+  widget = await build(data, { family, theme: args && args.widgetParameter, picture, now: new Date() });
 }
 
 if (config.runsInWidget) {
