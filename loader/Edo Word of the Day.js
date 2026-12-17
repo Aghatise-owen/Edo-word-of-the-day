@@ -1,10 +1,11 @@
-// Edo Word of the Day — loader v2. Install this once in Scriptable; you never need to reinstall it.
+// Edo Word of the Day — loader v3. Install this once in Scriptable; you never need to reinstall it.
 // Once a day it downloads the latest widget code and word list from GitHub,
 // keeps the last copy that worked, and draws the widget with it.
 //
 // Widget settings (touch and hold the widget > Edit Widget > Parameter):
 //   red (default), dark, bronze, blue, green, or a color like #123A5C
 // Tap the widget to see the next word; it goes back to today's word at midnight.
+// Tap ▶︎ in Scriptable to download the latest version from GitHub right away.
 
 const SOURCE = "https://raw.githubusercontent.com/Aghatise-owen/edo-word-of-the-day/main/";
 
@@ -13,6 +14,8 @@ const dir = fm.joinPath(fm.documentsDirectory(), "edo-word-of-the-day");
 if (!fm.fileExists(dir)) fm.createDirectory(dir, true);
 const file = name => fm.joinPath(dir, name);
 const todayKey = new Date().toDateString();
+// Run by hand in the app (not by the widget or a tap on it): always fetch the newest files.
+const FORCE = !config.runsInWidget && !((args && args.queryParameters) || {}).next;
 
 function readJSON(name, fallback) {
   const p = file(name);
@@ -28,7 +31,7 @@ function readJSON(name, fallback) {
 // Download a file at most once a day; keep the old copy if the new one fails its check.
 async function refresh(remote, local, check) {
   const stamp = readJSON("checked.json", {}) || {};
-  if (stamp[local] === todayKey && fm.fileExists(file(local))) return;
+  if (!FORCE && stamp[local] === todayKey && fm.fileExists(file(local))) return;
   try {
     const req = new Request(SOURCE + remote + "?day=" + encodeURIComponent(todayKey));
     req.timeoutInterval = 15;
