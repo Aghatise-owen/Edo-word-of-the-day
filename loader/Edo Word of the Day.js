@@ -15,7 +15,14 @@ const file = name => fm.joinPath(dir, name);
 const todayKey = new Date().toDateString();
 
 function readJSON(name, fallback) {
-  try { return JSON.parse(fm.readString(file(name))); } catch (e) { return fallback; }
+  const p = file(name);
+  if (!fm.fileExists(p)) return fallback;
+  try {
+    const value = JSON.parse(fm.readString(p));
+    return value == null ? fallback : value;
+  } catch (e) {
+    return fallback;
+  }
 }
 
 // Download a file at most once a day; keep the old copy if the new one fails its check.
