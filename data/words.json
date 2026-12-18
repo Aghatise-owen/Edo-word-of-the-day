@@ -107,15 +107,16 @@
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Marcia_del_re_di_Benin%2C_1765_%E2%80%93_BEIC_IE8950974.jpg/500px-Marcia_del_re_di_Benin%2C_1765_%E2%80%93_BEIC_IE8950974.jpg", "Royal procession, 1765"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/AMH-8088-KB_Houses_in_Benin.jpg/500px-AMH-8088-KB_Houses_in_Benin.jpg", "Houses in Benin, 1700s"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ancestral_shrine_Royal_Palace%2C_Benin_City%2C_1891_%28cropped%29.jpg/500px-Ancestral_shrine_Royal_Palace%2C_Benin_City%2C_1891_%28cropped%29.jpg", "Palace shrine, 1891"],
-  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Owo_Soup_and_starch_%28cropped%29.jpg/500px-Owo_Soup_and_starch_%28cropped%29.jpg", "Owo soup and starch"],
-  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Banga_Soup.jpg/500px-Banga_Soup.jpg", "Banga soup"],
-  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pounded_yam_%28Iy%C3%A0n%29.jpg/500px-Pounded_yam_%28Iy%C3%A0n%29.jpg", "Pounded yam"],
-  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Picture_Of_Ukodo.jpg/500px-Picture_Of_Ukodo.jpg", "Ukodo"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Edo_traditional_bridal_attire.jpg/500px-Edo_traditional_bridal_attire.jpg", "Bridal attire and okuku"],
+  ["https://upload.wikimedia.org/wikipedia/commons/9/92/Edo_State_Traditional_attire.jpg", "Men's coral beads"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg/500px-Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg", "Attire of the Oba's wives"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kola_Nut_in_Niger_Delta.jpg/500px-Kola_Nut_in_Niger_Delta.jpg", "Kola nuts"],
-  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Palm_Wine_in_Its_Traditional_Pot.jpg/500px-Palm_Wine_in_Its_Traditional_Pot.jpg", "Palm wine"],
-  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fried_plantain_%28dodo%29.jpg/500px-Fried_plantain_%28dodo%29.jpg", "Fried plantain"]
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Edo-Benin_City_Cultural_Attire.jpg/500px-Edo-Benin_City_Cultural_Attire.jpg", "Coral bead regalia"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/A_Edo_Nigerian_couple.jpg/500px-A_Edo_Nigerian_couple.jpg", "Edo wedding attire"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Benin_traditional_bridal_attire.jpg/500px-Benin_traditional_bridal_attire.jpg", "Bride in coral beads"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/A_Bride_in_Sacred_Tradition.jpg/500px-A_Bride_in_Sacred_Tradition.jpg", "Bride with coral fan"]
  ],
- "pictureOrder": ["City", "Artifact", "History", "Food"],
+ "pictureOrder": ["City", "Artifact", "History", "Culture"],
  "pictureSets": {
   "City": [
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Statue_of_a_Benin_Warrior_at_the_King%27s_Square_in_Benin_City_Edo_State.jpg/500px-Statue_of_a_Benin_Warrior_at_the_King%27s_Square_in_Benin_City_Edo_State.jpg", "King's Square"],
@@ -141,14 +142,15 @@
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/AMH-8088-KB_Houses_in_Benin.jpg/500px-AMH-8088-KB_Houses_in_Benin.jpg", "Houses in Benin, 1700s"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ancestral_shrine_Royal_Palace%2C_Benin_City%2C_1891_%28cropped%29.jpg/500px-Ancestral_shrine_Royal_Palace%2C_Benin_City%2C_1891_%28cropped%29.jpg", "Palace shrine, 1891"]
   ],
-  "Food": [
-   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Owo_Soup_and_starch_%28cropped%29.jpg/500px-Owo_Soup_and_starch_%28cropped%29.jpg", "Owo soup and starch"],
-   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Banga_Soup.jpg/500px-Banga_Soup.jpg", "Banga soup"],
-   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Pounded_yam_%28Iy%C3%A0n%29.jpg/500px-Pounded_yam_%28Iy%C3%A0n%29.jpg", "Pounded yam"],
-   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Picture_Of_Ukodo.jpg/500px-Picture_Of_Ukodo.jpg", "Ukodo"],
+  "Culture": [
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Edo_traditional_bridal_attire.jpg/500px-Edo_traditional_bridal_attire.jpg", "Bridal attire and okuku"],
+   ["https://upload.wikimedia.org/wikipedia/commons/9/92/Edo_State_Traditional_attire.jpg", "Men's coral beads"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg/500px-Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg", "Attire of the Oba's wives"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kola_Nut_in_Niger_Delta.jpg/500px-Kola_Nut_in_Niger_Delta.jpg", "Kola nuts"],
-   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Palm_Wine_in_Its_Traditional_Pot.jpg/500px-Palm_Wine_in_Its_Traditional_Pot.jpg", "Palm wine"],
-   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Fried_plantain_%28dodo%29.jpg/500px-Fried_plantain_%28dodo%29.jpg", "Fried plantain"]
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Edo-Benin_City_Cultural_Attire.jpg/500px-Edo-Benin_City_Cultural_Attire.jpg", "Coral bead regalia"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/A_Edo_Nigerian_couple.jpg/500px-A_Edo_Nigerian_couple.jpg", "Edo wedding attire"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Benin_traditional_bridal_attire.jpg/500px-Benin_traditional_bridal_attire.jpg", "Bride in coral beads"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/A_Bride_in_Sacred_Tradition.jpg/500px-A_Bride_in_Sacred_Tradition.jpg", "Bride with coral fan"]
   ]
  }
 }
