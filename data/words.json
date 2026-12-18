@@ -88,10 +88,23 @@
   ["Ọmerhan", "ɔ̀méřã̀", "fruit", "D"],
   ["Ẹghẹ", "ɛ̀ɣɛ̀", "time; period", "T"]
  ],
+ "language": "Edo",
+ "weekStart": "2026-12-13",
+ "weeks": [
+  {"theme": "Greetings", "days": [4, 6, 7, 0, 1, 2, 3]},
+  {"theme": "Family", "days": [8, 14, 20, 36, 46, 51, 61]},
+  {"theme": "Numbers", "days": [9, 15, 21, 27, 32, 37, 42]},
+  {"theme": "Time of day", "days": [10, 16, 22, 28, 33, 38, 43]},
+  {"theme": "Food", "days": [11, 17, 23, 29, 34, 39, 49]},
+  {"theme": "Feelings", "days": [12, 18, 24, 30, 35, 40, 45]},
+  {"theme": "Days, months and years", "days": [48, 53, 58, 63, 67, 69, 71]}
+ ],
  "pictures": [
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Statue_of_a_Benin_Warrior_at_the_King%27s_Square_in_Benin_City_Edo_State.jpg/500px-Statue_of_a_Benin_Warrior_at_the_King%27s_Square_in_Benin_City_Edo_State.jpg", "King's Square"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Royal_Palace_of_the_Oba_of_Benin.jpg/500px-Royal_Palace_of_the_Oba_of_Benin.jpg", "The Oba's palace"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Gateway_entrance_to_Oba_palace.jpg/500px-Gateway_entrance_to_Oba_palace.jpg", "Gate to the Oba's palace"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Benin-city.jpg/500px-Benin-city.jpg", "Benin City street"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Oba_of_Benin_Palace%2C_Benin%2C_Edo_state.jpg/500px-Oba_of_Benin_Palace%2C_Benin%2C_Edo_state.jpg", "Palace archway"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oba_Ogiso_-_Benin.jpg/500px-Oba_Ogiso_-_Benin.jpg", "Statue of Aruan of Udo"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/High-Way_in_Benin_City%2C_Edo_State.jpg/500px-High-Way_in_Benin_City%2C_Edo_State.jpg", "Benin–Lagos Road"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Picture_depicting_the_Oba_of_Benin_at_Court.jpg/500px-Picture_depicting_the_Oba_of_Benin_at_Court.jpg", "Oba at court statue"],
@@ -109,10 +122,13 @@
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ancestral_shrine_Royal_Palace%2C_Benin_City%2C_1891_%28cropped%29.jpg/500px-Ancestral_shrine_Royal_Palace%2C_Benin_City%2C_1891_%28cropped%29.jpg", "Palace shrine, 1891"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Edo_traditional_bridal_attire.jpg/500px-Edo_traditional_bridal_attire.jpg", "Bridal attire and okuku"],
   ["https://upload.wikimedia.org/wikipedia/commons/9/92/Edo_State_Traditional_attire.jpg", "Men's coral beads"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Queen_Mother_of_Benin_Kingdom.jpg/500px-Queen_Mother_of_Benin_Kingdom.jpg", "Queen Mother in coral beads"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg/500px-Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg", "Attire of the Oba's wives"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kola_Nut_in_Niger_Delta.jpg/500px-Kola_Nut_in_Niger_Delta.jpg", "Kola nuts"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Edo_figure.jpg/500px-Edo_figure.jpg", "Ivory figure in coral beads"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Edo-Benin_City_Cultural_Attire.jpg/500px-Edo-Benin_City_Cultural_Attire.jpg", "Coral bead regalia"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/A_Edo_Nigerian_couple.jpg/500px-A_Edo_Nigerian_couple.jpg", "Edo wedding attire"],
+  ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bronze_head_of_a_girl_wearing_coral-bead_head-dress._Benin%2C_West_Africa.jpg/500px-Bronze_head_of_a_girl_wearing_coral-bead_head-dress._Benin%2C_West_Africa.jpg", "Coral-bead headdress"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Benin_traditional_bridal_attire.jpg/500px-Benin_traditional_bridal_attire.jpg", "Bride in coral beads"],
   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/A_Bride_in_Sacred_Tradition.jpg/500px-A_Bride_in_Sacred_Tradition.jpg", "Bride with coral fan"]
  ],
@@ -120,8 +136,10 @@
  "pictureSets": {
   "City": [
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Statue_of_a_Benin_Warrior_at_the_King%27s_Square_in_Benin_City_Edo_State.jpg/500px-Statue_of_a_Benin_Warrior_at_the_King%27s_Square_in_Benin_City_Edo_State.jpg", "King's Square"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Royal_Palace_of_the_Oba_of_Benin.jpg/500px-Royal_Palace_of_the_Oba_of_Benin.jpg", "The Oba's palace"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Gateway_entrance_to_Oba_palace.jpg/500px-Gateway_entrance_to_Oba_palace.jpg", "Gate to the Oba's palace"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Benin-city.jpg/500px-Benin-city.jpg", "Benin City street"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Oba_of_Benin_Palace%2C_Benin%2C_Edo_state.jpg/500px-Oba_of_Benin_Palace%2C_Benin%2C_Edo_state.jpg", "Palace archway"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Oba_Ogiso_-_Benin.jpg/500px-Oba_Ogiso_-_Benin.jpg", "Statue of Aruan of Udo"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/High-Way_in_Benin_City%2C_Edo_State.jpg/500px-High-Way_in_Benin_City%2C_Edo_State.jpg", "Benin–Lagos Road"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Picture_depicting_the_Oba_of_Benin_at_Court.jpg/500px-Picture_depicting_the_Oba_of_Benin_at_Court.jpg", "Oba at court statue"],
@@ -145,10 +163,13 @@
   "Culture": [
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Edo_traditional_bridal_attire.jpg/500px-Edo_traditional_bridal_attire.jpg", "Bridal attire and okuku"],
    ["https://upload.wikimedia.org/wikipedia/commons/9/92/Edo_State_Traditional_attire.jpg", "Men's coral beads"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Queen_Mother_of_Benin_Kingdom.jpg/500px-Queen_Mother_of_Benin_Kingdom.jpg", "Queen Mother in coral beads"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg/500px-Traditional_attire_of_the_wives_of_the_Oba_of_Benin.jpg", "Attire of the Oba's wives"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Kola_Nut_in_Niger_Delta.jpg/500px-Kola_Nut_in_Niger_Delta.jpg", "Kola nuts"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Edo_figure.jpg/500px-Edo_figure.jpg", "Ivory figure in coral beads"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Edo-Benin_City_Cultural_Attire.jpg/500px-Edo-Benin_City_Cultural_Attire.jpg", "Coral bead regalia"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/A_Edo_Nigerian_couple.jpg/500px-A_Edo_Nigerian_couple.jpg", "Edo wedding attire"],
+   ["https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bronze_head_of_a_girl_wearing_coral-bead_head-dress._Benin%2C_West_Africa.jpg/500px-Bronze_head_of_a_girl_wearing_coral-bead_head-dress._Benin%2C_West_Africa.jpg", "Coral-bead headdress"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Benin_traditional_bridal_attire.jpg/500px-Benin_traditional_bridal_attire.jpg", "Bride in coral beads"],
    ["https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/A_Bride_in_Sacred_Tradition.jpg/500px-A_Bride_in_Sacred_Tradition.jpg", "Bride with coral fan"]
   ]
