@@ -8,7 +8,8 @@
   "N": "Numbers",
   "T": "Time",
   "D": "Food",
-  "E": "Feelings"
+  "E": "Feelings",
+  "P": "Palace titles"
  },
  "sources": {
   "default": "Agheyisi, An Ẹdo-English Dictionary (1986)",
@@ -86,7 +87,14 @@
   ["Afọ", "àfɔ́", "vegetables; vegetable soup", "D"],
   ["Ẹdẹgbegbe", "ɛ̀dɛ́gbégbè", "every day; daily", "T"],
   ["Ọmerhan", "ɔ̀méřã̀", "fruit", "D"],
-  ["Ẹghẹ", "ɛ̀ɣɛ̀", "time; period", "T"]
+  ["Ẹghẹ", "ɛ̀ɣɛ̀", "time; period", "T"],
+  ["Ọba", "ɔ́bá", "the ruler of the Benin kingdom; king", "P"],
+  ["Iyọba", "íyɔ́bá", "the Queen Mother; literally 'mother of the Ọba'", "P"],
+  ["Edaikẹn", "èdàíkɛ̃́", "heir to the throne; crown prince, whose court is at Uselu", "P"],
+  ["Oloi", "ólói", "a wife of the Ọba (plural: iloi)", "P"],
+  ["Iyasẹ", "íyàsɛ́", "the most important chief in Benin; head of the town chiefs", "P"],
+  ["Oliha", "ólíhà", "the chief first in rank among the Uzama", "P"],
+  ["Uzama", "ùzámà", "the council of seven senior chiefs", "P"]
  ],
  "language": "Edo",
  "weekStart": "2026-12-13",
@@ -97,6 +105,7 @@
   {"theme": "Time of day", "days": [10, 16, 22, 28, 33, 38, 43]},
   {"theme": "Food", "days": [11, 17, 23, 29, 34, 39, 49]},
   {"theme": "Feelings", "days": [12, 18, 24, 30, 35, 40, 45]},
+  {"theme": "Palace titles", "days": [72, 73, 74, 75, 76, 77, 78]},
   {"theme": "Days, months and years", "days": [48, 53, 58, 63, 67, 69, 71]}
  ],
  "pictures": [

@@ -39,7 +39,7 @@ You only do this once. New words, pictures and design updates arrive by themselv
 ## Using it
 
 - **One new word every day** at midnight. Everyone gets the same word on the same day.
-- **A new theme every Sunday**, like Greetings, Family, Numbers or Food. All 7 words that week fit the theme, shown at the top of the widget.
+- **A new theme every Sunday**, like Greetings, Family, Numbers or Palace titles. All 7 words that week fit the theme, shown at the top of the widget.
 - iPhone decides exactly when widgets redraw, so the new word can take a little while after midnight to appear. To see it right away, open Scriptable and tap **▶︎** on **Edo Word of the Day**.
 - **Sizes:** small, medium (recommended) and large all work. Add more than one if you like.
 
@@ -78,6 +78,8 @@ The default is **coral-bead red**, the red of the Benin royal court. To pick ano
 | `data/words.json` | The words, the weekly themes and the pictures. Weeks run Sunday to Saturday from `weekStart`; `weeks[k].days` lists that week's 7 words (indexes into `words`, Sunday first). After the last week the themes start again. Everyone sees the same word on the same day. |
 
 To add a theme: append its words to `words` (`[word, tones, meaning, category]`), then append `{"theme": "...", "days": [7 indexes]}` to `weeks`. Always add at the end, so past and current weeks stay the same.
+
+Before pushing a change to `data/words.json`, run `node tools/check-data.js`. It checks that the themes, words and pictures fit together the way the widget and older installs expect.
 
 ## Sources
 

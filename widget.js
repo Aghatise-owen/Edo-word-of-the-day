@@ -164,7 +164,7 @@ module.exports = async function build(data, opts) {
   return wd;
 };
 
-// Today's picture. With picture sets, the kind rotates every day (City, Artifact, History, Food)
+// Today's picture. With picture sets, the kind rotates every day (City, Artifact, History, Culture)
 // and each kind steps through its own pictures. Returns [url, "Kind · caption"].
 function pictureOf(data, now) {
   const n = todayIndex(data, now);
