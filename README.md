@@ -1,6 +1,6 @@
 # Edo Word of the Day
 
-Learn one Edo (Ẹ̀dó) word every day, right on your iPhone Home Screen, with a picture from the history of the Benin Kingdom.
+Learn one Edo (Ẹ̀dó) word every day, right on your iPhone Home Screen, with a daily picture of Benin: the city, its artifacts, its history and its food.
 
 **Works on any iPhone with iOS 14 or later. Free. Takes about 3 minutes.**
 
@@ -83,6 +83,9 @@ To add a theme: append its words to `words` (`[word, tones, meaning, category]`)
 
 - Words and tone transcriptions: Rebecca N. Agheyisi, *An Ẹdo-English Dictionary* (1986), digital edition by the Centre for Edo Studies.
 - "Ù rú èsé" (thank you): Alex G. Igbineweka, *Teach Yourself Edo Language*.
-- Pictures: public domain and CC0 images on Wikimedia Commons (Metropolitan Museum of Art open access photos, and Olfert Dapper's 1668 engraving of Benin City).
+- Pictures (Wikimedia Commons). They rotate daily: City, Artifact, History, Food.
+  - Artifacts: Metropolitan Museum of Art open access (public domain / CC0).
+  - History, public domain: Jacob van Meurs, *View of the city of Benin* (1668); *Marcia del re di Benin* (1765, BEIC); *Houses in Benin* (Jakob van der Schley, 1700s); Cyril Punch, ancestral shrine of the royal palace (1891).
+  - City and Food, all CC BY-SA 4.0: BMCommunications (King's Square warrior statue; Oba at court statue), MediaMOF (gate to the Oba's palace), TheOreva (Benin City street), DipoTayo (statue of Aruan of Udo), Faithfulness Opadeji (Benin–Lagos road), GodwinPaya (drummer statue), Justdifference (owo soup and starch), Ehinomen55 (banga soup), Taoheedah (pounded yam), Randybloc (ukodo), Ighophua (kola nuts), Kwabenabaop (palm wine), Obasi Ogbeyialu Precious (fried plantain).
 
 Edo speakers: corrections are welcome. Open an issue or a pull request.

@@ -71,7 +71,7 @@ function themeOf(name) {
 module.exports = async function build(data, opts) {
   const now = opts.now || new Date();
   const { w, label: cat } = today(data, now);
-  const pic = pick(data.pictures, todayIndex(data, now));
+  const pic = pictureOf(data, now);
   const short = w[2].split(";")[0];
   const th = themeOf(opts.theme);
 
@@ -157,13 +157,29 @@ module.exports = async function build(data, opts) {
     im.cornerRadius = 14;
     im.applyFillingContentMode();
     wd.addSpacer(4);
-    text(wd, pic[1] + " · Benin Kingdom", 12, { color: SOFT });
+    text(wd, pic[1], 12, { color: SOFT, min: 0.7 });
   }
   wd.addSpacer();
   text(wd, "ẹ as in bet · ọ as in law · kh as in loch · ´ high, ` low tone", 11, { color: SOFT, min: 0.7 });
   return wd;
 };
 
+// Today's picture. With picture sets, the kind rotates every day (City, Artifact, History, Food)
+// and each kind steps through its own pictures. Returns [url, "Kind · caption"].
+function pictureOf(data, now) {
+  const n = todayIndex(data, now);
+  const order = data.pictureOrder, sets = data.pictureSets;
+  if (Array.isArray(order) && order.length && sets) {
+    const kind = pick(order, n);
+    const list = sets[kind];
+    if (Array.isArray(list) && list.length) {
+      const p = pick(list, Math.floor(n / order.length));
+      return [p[0], kind + " · " + p[1]];
+    }
+  }
+  return pick(data.pictures, n);
+}
+
 module.exports.pictureFor = function (data, now) {
-  return pick(data.pictures, todayIndex(data, now || new Date()));
+  return pictureOf(data, now || new Date());
 };
